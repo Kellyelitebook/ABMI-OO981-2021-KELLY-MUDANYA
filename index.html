@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Tuk Pharmacy Ltd - Online Medicine Delivery in Kenya</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>New Tuk Pharmacy Ltd</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><button id="loginBtn">Login</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h2>Your Trusted Online Pharmacy in Kenya</h2>
+                <p>Fast, safe & genuine medicine delivery nationwide.</p>
+                <button id="shopNow">Shop Now</button>
+            </div>
+        </section>
+
+        <section id="slideshow">
+            <div class="slides">
+                <img src="https://pharmily.co.ke/storage/files/2025/09/29/284-1Jn_15_00_57_we-deliver.jpeg" alt="Fast Delivery Kenya">
+                <img src="https://sokodirectory.com/wp-content/uploads/2024/03/SVG_6854-GLOVO-0174.jpg" alt="Medicine Delivery Rider">
+                <img src="https://peopledaily.digital/wp-content/uploads/2019/11/medicine.jpg" alt="Genuine Medicines Counter">
+            </div>
+        </section>
+
+        <section id="products" class="container">
+            <h2>Featured Medicines</h2>
+            <div class="product-grid" id="productGrid"></div>
+            <div class="cart">
+                <h3>Shopping Cart (<span id="cartCount">0</span> items)</h3>
+                <ul id="cartItems"></ul>
+                <p>Total: KES <span id="cartTotal">0</span></p>
+                <button id="checkoutBtn">Proceed to Checkout</button>
+            </div>
+        </section>
+
+        <section id="about" class="container">
+            <h2>About Us</h2>
+            <p class="accordion">Click to read more</p>
+            <div class="panel">
+                <p>Licensed pharmacy offering genuine medicines with fast delivery across Kenya.</p>
+            </div>
+        </section>
+
+        <section id="contact" class="container">
+            <h2>Contact Us</h2>
+            <p>Email: info@newtukpharmacy.co.ke | Phone: <a href="tel:+254708070613">0708 070 613</a> | Nairobi, Kenya</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 New Tuk Pharmacy Ltd. All rights reserved.</p>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Customer Login</h2>
+            <form id="loginForm">
+                <input type="text" id="username" placeholder="Username" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button type="submit">Login</button>
+                <p id="loginError" style="color:red;"></p>
+            </form>
+            <p><small>Demo: username <strong>customer</strong>, password <strong>pharmacy123</strong></small></p>
+        </div>
+    </div>
+
+    <!-- Confirmation Modal -->
+    <div id="confirmModal" class="modal">
+        <div class="modal-content">
+            <span class="close confirm-close">&times;</span>
+            <h2>Confirm Your Order</h2>
+            <div id="confirmItems"></div>
+            <p><strong>Total: KES <span id="confirmTotal">0</span></strong></p>
+            <button id="confirmOrderBtn">Confirm & Place Order</button>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content success">
+            <span class="close success-close">&times;</span>
+            <h2>Order Successful! 🎉</h2>
+            <p>Thank you for shopping with New Tuk Pharmacy Ltd.</p>
+            <p>Your medicines will be delivered within 24-48 hours.</p>
+            <button id="downloadInvoice">Download Invoice</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
